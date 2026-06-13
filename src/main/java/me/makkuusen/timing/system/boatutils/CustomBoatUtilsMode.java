@@ -500,6 +500,7 @@ public class CustomBoatUtilsMode {
     }
 
     private int getVersionRequirementFromSettingName(String settingName) {
+<<<<<<< Updated upstream
         switch (settingName) {
             case "placeholder" -> {
                 return 1;
@@ -508,6 +509,22 @@ public class CustomBoatUtilsMode {
                 return 11;
             }
         }
+=======
+        return switch (settingName) {
+            case "walltapMultiplier",
+                 "jumps",
+                 "scale",
+                 "stepUpSlipperiness" -> 19;
+            case "fixDoubleWaterElevation",
+                 "lateralSlipperiness",
+                 "brakeSlipperiness",
+                 "multiStepping",
+                 "maxSpeed",
+                 "maxSpeedResistance",
+                 "honeyCompatibility" -> 21;
+            default -> 11;
+        };
+>>>>>>> Stashed changes
     }
 
     public int getRequiredVersion() {
